@@ -1,0 +1,18 @@
+.card-img-top {
+  height: 200px;     
+  object-fit: contain; 
+  padding: 10px;       
+  background-color: #fff; 
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover; 
+}
+.card-category {
+  font-size: 14px;
+  font-weight: 600;             
+  text-transform: capitalize;
+  padding:10px;     
+}
+
